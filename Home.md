@@ -1,0 +1,1 @@
+Mobile version of the Individual Recipe Management Application
